@@ -4,7 +4,11 @@
   "title": "TiHub",
   "description": "Cloud and data cost calculators: Databricks, Snowflake, Redshift, Glue, AWS. By TiHub engineers.",
   "websiteUrl": "https://mcp.tihub.space/",
-  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/ximmit/tihub-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",

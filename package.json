@@ -1,6 +1,6 @@
 {
   "name": "tihub-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "TiHub MCP server (mcp.tihub.space) and the calculators engine shared with finops.tihub.space",
   "scripts": {
     "dev": "node server/dev.js",

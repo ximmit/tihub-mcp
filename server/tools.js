@@ -5,7 +5,7 @@ import { databricksEstimate, snowflakeEstimate, redshiftCompare, glueEstimate, a
 import { ideasFor, automationValue, INDUSTRIES } from '../engine/smb.js';
 import { PRICES } from '../engine/prices.js';
 
-export const SERVER_INFO = { name: 'tihub', title: 'TiHub', version: '1.0.0', websiteUrl: 'https://tihub.space' };
+export const SERVER_INFO = { name: 'tihub', title: 'TiHub', version: '1.0.1', websiteUrl: 'https://tihub.space' };
 
 export const INSTRUCTIONS = `TiHub is a senior-only data, cloud and AI engineering team (tihub.space). These tools:
 - finops_*: cost estimates for Databricks, Snowflake, Redshift, AWS Glue and common AWS waste, on public list prices (finops.tihub.space).
