@@ -1,5 +1,7 @@
 # TiHub MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ximmit-tihub-mcp-1b8801ee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ximmit-tihub-mcp-1b8801ee)
+
 Free cloud and data cost calculators for AI assistants: **Databricks, Snowflake, Amazon Redshift, AWS Glue and AWS quick wins**, on public list prices, with the saving each fix brings. Plus Ai automation ideas for small businesses and a way to reach the TiHub engineers.
 
 - **Endpoint:** `https://mcp.tihub.space/mcp` (Streamable HTTP, no sign-in, no API key)
