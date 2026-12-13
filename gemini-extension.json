@@ -1,0 +1,10 @@
+{
+  "name": "tihub",
+  "version": "1.0.1",
+  "description": "Databricks, Snowflake, Redshift, Glue and AWS cost estimates from the TiHub remote MCP server",
+  "mcpServers": {
+    "tihub": {
+      "httpUrl": "https://mcp.tihub.space/mcp"
+    }
+  }
+}

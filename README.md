@@ -20,6 +20,8 @@ Free cloud and data cost calculators for AI assistants: **Databricks, Snowflake,
 claude mcp add --transport http tihub https://mcp.tihub.space/mcp
 ```
 
+- **Gemini CLI:** `gemini extensions install https://github.com/ximmit/tihub-mcp`
+
 ## Tools
 
 | Tool | What it answers |

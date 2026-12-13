@@ -92,7 +92,7 @@ ${groups}
 <h2>Privacy</h2>
 <p class="note">The calculators work only on the numbers you type and never connect to your systems. We log which tool was called and when, without IP addresses, names or emails. A request reaches the team only if you ask the assistant to send it and confirm; it goes to our inbox by email.</p>
 </main>
-<footer><span>© 2026 TiHub</span><a href="${CONTACT.sites.main}">tihub.space</a><a href="${CONTACT.sites.finops}">finops.tihub.space</a><a href="${CONTACT.sites.ai}">ai.tihub.space</a><a href="${CONTACT.sites.security}">security.tihub.space</a><a href="https://tihub.space/privacy">Privacy</a></footer>
+<footer><span>© 2026 TiHub</span><a href="${CONTACT.sites.main}">tihub.space</a><a href="${CONTACT.sites.finops}">finops.tihub.space</a><a href="${CONTACT.sites.ai}">ai.tihub.space</a><a href="${CONTACT.sites.security}">security.tihub.space</a><a href="https://tihub.space/privacy">Privacy</a><a href="https://github.com/ximmit/tihub-mcp">Source code (MIT)</a><a href="https://registry.modelcontextprotocol.io/v0/servers?search=space.tihub">MCP Registry: space.tihub/tihub</a></footer>
 </div></body></html>`;
 }
 
