@@ -1,0 +1,22 @@
+{
+  "name": "tihub-mcp",
+  "version": "1.0.0",
+  "description": "TiHub MCP server (mcp.tihub.space) and the calculators engine shared with finops.tihub.space",
+  "scripts": {
+    "dev": "node server/dev.js",
+    "test": "node --test tests/",
+    "deploy": "bash infra/deploy.sh"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ximmit/tihub-mcp"
+  },
+  "homepage": "https://mcp.tihub.space"
+}

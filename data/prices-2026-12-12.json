@@ -1,0 +1,2462 @@
+{
+  "databricks": [
+    {
+      "key": "aws_premium_jobs_compute",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Lakeflow Jobs classic; bill name 'Jobs Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_jobs_compute_photon",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon raises DBU/hr (see photon multiplier entries). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_all_purpose_compute",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Classic All-Purpose clusters. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_all_purpose_compute_photon",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon DBU emission 2X. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_serverless_jobs",
+      "value": 0.35,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. bill name 'Jobs Serverless Compute' (AWS/GCP), 'Automated Serverless Compute' (Azure); Standard and Performance Optimized modes share this rate. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_serverless_notebooks",
+      "value": 0.75,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. Interactive Serverless Compute (serverless notebooks / all-purpose). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_sql_classic",
+      "value": 0.22,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_sql_pro",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Pro Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_sql_serverless",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'; region-specific rate. bill name 'Serverless SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_lakeflow_pipelines_classic_core",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Core; bill name 'DLT Core Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_lakeflow_pipelines_classic_pro",
+      "value": 0.25,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Pro; bill name 'DLT Pro Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_lakeflow_pipelines_classic_advanced",
+      "value": 0.36,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Advanced; bill name 'DLT Advanced Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_lakeflow_pipelines_serverless",
+      "value": 0.35,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. serverless pipelines priced separately from classic Core/Pro/Advanced; also the rate for Materialized Views/Streaming Tables. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_premium_lakehouse_rt",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'. NEW warehouse type (BETA); promo: 30% fewer DBUs billed until 2027-01-31 (SKU price unchanged); bill name 'Lakehouse Serverless Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_jobs_compute",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Lakeflow Jobs classic; bill name 'Jobs Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_jobs_compute_photon",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon raises DBU/hr (see photon multiplier entries). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_all_purpose_compute",
+      "value": 0.65,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Classic All-Purpose clusters. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_all_purpose_compute_photon",
+      "value": 0.65,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon DBU emission 2X. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_serverless_jobs",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. bill name 'Jobs Serverless Compute' (AWS/GCP), 'Automated Serverless Compute' (Azure); Standard and Performance Optimized modes share this rate. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_serverless_notebooks",
+      "value": 0.95,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. Interactive Serverless Compute (serverless notebooks / all-purpose). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_sql_classic",
+      "value": 0.22,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_sql_pro",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Pro Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_sql_serverless",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'; region-specific rate. bill name 'Serverless SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_lakeflow_pipelines_classic_core",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Core; bill name 'DLT Core Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_lakeflow_pipelines_classic_pro",
+      "value": 0.25,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Pro; bill name 'DLT Pro Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_lakeflow_pipelines_classic_advanced",
+      "value": 0.36,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Advanced; bill name 'DLT Advanced Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_lakeflow_pipelines_serverless",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. serverless pipelines priced separately from classic Core/Pro/Advanced; also the rate for Materialized Views/Streaming Tables. Value from the page's data file cards.json"
+    },
+    {
+      "key": "aws_enterprise_lakehouse_rt",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-east-1 (US East N. Virginia)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'. NEW warehouse type (BETA); promo: 30% fewer DBUs billed until 2027-01-31 (SKU price unchanged); bill name 'Lakehouse Serverless Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_jobs_compute",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Lakeflow Jobs classic; bill name 'Jobs Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_jobs_compute_photon",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon raises DBU/hr (see photon multiplier entries). Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_all_purpose_compute",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Classic All-Purpose clusters. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_all_purpose_compute_photon",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon DBU emission 2X. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_serverless_jobs",
+      "value": 0.35,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. bill name 'Jobs Serverless Compute' (AWS/GCP), 'Automated Serverless Compute' (Azure); Standard and Performance Optimized modes share this rate. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_serverless_notebooks",
+      "value": 0.75,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. Interactive Serverless Compute (serverless notebooks / all-purpose). Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_sql_classic",
+      "value": 0.22,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_sql_pro",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Pro Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_sql_serverless",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'; region-specific rate. bill name 'Serverless SQL Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_lakeflow_pipelines_classic_core",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Core; bill name 'DLT Core Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_lakeflow_pipelines_classic_pro",
+      "value": 0.25,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Pro; bill name 'DLT Pro Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_lakeflow_pipelines_classic_advanced",
+      "value": 0.36,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Advanced; bill name 'DLT Advanced Compute' (Photon variant same $/DBU). Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_lakeflow_pipelines_serverless",
+      "value": 0.35,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. serverless pipelines priced separately from classic Core/Pro/Advanced; also the rate for Materialized Views/Streaming Tables. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_premium_lakehouse_rt",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'. NEW warehouse type (BETA); promo: 30% fewer DBUs billed until 2027-01-31 (SKU price unchanged); bill name 'Lakehouse Serverless Compute'. Value from the page's data file cards.json"
+    },
+    {
+      "key": "gcp_enterprise_jobs_compute",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Lakeflow Jobs classic; bill name 'Jobs Compute'. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_jobs_compute_photon",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon raises DBU/hr (see photon multiplier entries). Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_all_purpose_compute",
+      "value": 0.65,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Classic All-Purpose clusters. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_all_purpose_compute_photon",
+      "value": 0.65,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon DBU emission 2X. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_serverless_jobs",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. bill name 'Jobs Serverless Compute' (AWS/GCP), 'Automated Serverless Compute' (Azure); Standard and Performance Optimized modes share this rate. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_serverless_notebooks",
+      "value": 0.95,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. Interactive Serverless Compute (serverless notebooks / all-purpose). Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_sql_classic",
+      "value": 0.22,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Compute'. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_sql_pro",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Pro Compute'. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_sql_serverless",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'; region-specific rate. bill name 'Serverless SQL Compute'. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_lakeflow_pipelines_classic_core",
+      "value": 0.2,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Core; bill name 'DLT Core Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_lakeflow_pipelines_classic_pro",
+      "value": 0.25,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Pro; bill name 'DLT Pro Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_lakeflow_pipelines_classic_advanced",
+      "value": 0.36,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Advanced; bill name 'DLT Advanced Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_lakeflow_pipelines_serverless",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. serverless pipelines priced separately from classic Core/Pro/Advanced; also the rate for Materialized Views/Streaming Tables. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "gcp_enterprise_lakehouse_rt",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "us-central1 (US Iowa)",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'. NEW warehouse type (BETA); promo: 30% fewer DBUs billed until 2027-01-31 (SKU price unchanged); bill name 'Lakehouse Serverless Compute'. Value from the page's data file cards.json; page banner about GCP Enterprise priced as Premium 'until June 30, 2026' has expired; prices shown are pre-promotion list"
+    },
+    {
+      "key": "azure_premium_jobs_compute",
+      "value": 0.3,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Lakeflow Jobs classic; bill name 'Jobs Compute'. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_jobs_compute_photon",
+      "value": 0.3,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon raises DBU/hr (see photon multiplier entries). Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_all_purpose_compute",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. Classic All-Purpose clusters. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_all_purpose_compute_photon",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. same $/DBU as non-Photon; Photon DBU emission 2X. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_serverless_jobs",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. bill name 'Jobs Serverless Compute' (AWS/GCP), 'Automated Serverless Compute' (Azure); Standard and Performance Optimized modes share this rate. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_serverless_notebooks",
+      "value": 0.95,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. Interactive Serverless Compute (serverless notebooks / all-purpose). Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_sql_classic",
+      "value": 0.22,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Compute'. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_sql_pro",
+      "value": 0.55,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. bill name 'SQL Pro Compute'. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_sql_serverless",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'; region-specific rate. bill name 'Serverless SQL Compute'. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_lakeflow_pipelines_classic_core",
+      "value": 0.3,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Core; bill name 'DLT Core Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_lakeflow_pipelines_classic_pro",
+      "value": 0.38,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Pro; bill name 'DLT Pro Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_lakeflow_pipelines_classic_advanced",
+      "value": 0.54,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "classic: plus underlying cloud VM cost billed by cloud provider. formerly DLT Advanced; bill name 'DLT Advanced Compute' (Photon variant same $/DBU). Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_lakeflow_pipelines_serverless",
+      "value": 0.45,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-pipelines",
+      "checked": "2026-12-12",
+      "note": "serverless: rate includes underlying cloud compute (page: 'Includes underlying compute costs'); region-specific rate. serverless pipelines priced separately from classic Core/Pro/Advanced; also the rate for Materialized Views/Streaming Tables. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_premium_lakehouse_rt",
+      "value": 0.7,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Premium",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "serverless: page says '*Includes cloud instance cost'. NEW warehouse type (BETA); promo: 30% fewer DBUs billed until 2027-01-31 (SKU price unchanged); bill name 'Lakehouse Serverless Compute'. Value from the page's data file cards.json; matches Azure Retail Prices API (eastus). Azure Premium corresponds to Enterprise on AWS/GCP (per Databricks page)"
+    },
+    {
+      "key": "azure_standard_legacy_all_purpose_compute",
+      "value": 0.4,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Standard (RETIRED 2026-10-01)",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'",
+      "checked": "2026-12-12",
+      "note": "LEGACY ONLY - do not offer in calculators: Microsoft page says 'Azure Databricks standard tier will be retired on October 1, 2026' and its tier selector lists Premium only; Databricks says Standard workspaces are upgraded to Premium on 2026-10-01 (Azure). Meter still present in Azure Retail Prices API. classic: plus underlying cloud VM cost billed by cloud provider"
+    },
+    {
+      "key": "azure_standard_legacy_all_purpose_compute_photon",
+      "value": 0.4,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Standard (RETIRED 2026-10-01)",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'",
+      "checked": "2026-12-12",
+      "note": "LEGACY ONLY - do not offer in calculators: Microsoft page says 'Azure Databricks standard tier will be retired on October 1, 2026' and its tier selector lists Premium only; Databricks says Standard workspaces are upgraded to Premium on 2026-10-01 (Azure). Meter still present in Azure Retail Prices API. classic: plus underlying cloud VM cost billed by cloud provider"
+    },
+    {
+      "key": "azure_standard_legacy_jobs_compute",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Standard (RETIRED 2026-10-01)",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'",
+      "checked": "2026-12-12",
+      "note": "LEGACY ONLY - do not offer in calculators: Microsoft page says 'Azure Databricks standard tier will be retired on October 1, 2026' and its tier selector lists Premium only; Databricks says Standard workspaces are upgraded to Premium on 2026-10-01 (Azure). Meter still present in Azure Retail Prices API. classic: plus underlying cloud VM cost billed by cloud provider"
+    },
+    {
+      "key": "azure_standard_legacy_jobs_compute_photon",
+      "value": 0.15,
+      "unit": "USD per DBU",
+      "region": "East US",
+      "tier_or_edition": "Standard (RETIRED 2026-10-01)",
+      "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName eq 'Azure Databricks' and armRegionName eq 'eastus'",
+      "checked": "2026-12-12",
+      "note": "LEGACY ONLY - do not offer in calculators: Microsoft page says 'Azure Databricks standard tier will be retired on October 1, 2026' and its tier selector lists Premium only; Databricks says Standard workspaces are upgraded to Premium on 2026-10-01 (Azure). Meter still present in Azure Retail Prices API. classic: plus underlying cloud VM cost billed by cloud provider"
+    },
+    {
+      "key": "photon_dbu_multiplier_jobs_and_pipelines_classic_aws",
+      "value": 2.9,
+      "unit": "x DBU/hr vs non-Photon",
+      "region": "AWS (all regions)",
+      "tier_or_edition": "Premium/Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "page: 'DBU emission rate 2.9X vs. non-Photon'; confirmed in calculator data AWS.json (Jobs Compute Photon / Jobs Compute dburate = 2.9 for 528 of 538 instances, 2.88-2.89 for the rest). Same 2.9x for DLT/Lakeflow classic Photon"
+    },
+    {
+      "key": "photon_dbu_multiplier_jobs_and_pipelines_classic_gcp",
+      "value": 2.5,
+      "unit": "x DBU/hr vs non-Photon",
+      "region": "GCP (all regions)",
+      "tier_or_edition": "Premium/Enterprise",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "page shows a 2.5X row for one cloud; calculator data GCP.json gives Photon/non-Photon dburate = 2.5 for 143 of 147 instances (2.51 for 4), same for DLT classic"
+    },
+    {
+      "key": "photon_dbu_multiplier_jobs_classic_azure",
+      "value": 2.5,
+      "unit": "x DBU/hr vs non-Photon",
+      "region": "East US / all Azure regions",
+      "tier_or_edition": "Premium",
+      "source": "https://azure.microsoft.com/en-us/pricing/details/databricks/",
+      "checked": "2026-12-12",
+      "note": "derived from Microsoft instance tables (Jobs Compute vs Jobs Compute with Photon DBU Count): 2.5x for 195 instances, ~2.5x for 7, 2.0x for 22. NOTE: the same Microsoft page's Lakeflow Spark Declarative Pipelines feature table says 'DBU emission rate 2.9X vs non-Photon' for classic pipelines"
+    },
+    {
+      "key": "photon_dbu_multiplier_all_purpose_classic",
+      "value": 2.0,
+      "unit": "x DBU/hr vs non-Photon",
+      "region": "AWS, Azure, GCP",
+      "tier_or_edition": "Premium/Enterprise",
+      "source": "https://www.databricks.com/product/pricing/datascience-ml",
+      "checked": "2026-12-12",
+      "note": "page: 'DBU emission rate 2X vs. non Photon' shown for aws, azure and google; confirmed 2.0x in AWS.json, GCP.json and Microsoft Azure instance tables"
+    },
+    {
+      "key": "serverless_minimum_billing_seconds",
+      "value": 60,
+      "unit": "seconds",
+      "region": "AWS, Azure, GCP",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/lakeflow-jobs",
+      "checked": "2026-12-12",
+      "note": "page FAQ: 'Serverless compute is billed with a one-minute minimum.' No VM startup time is billed on serverless"
+    },
+    {
+      "key": "lakehouse_rt_promo_dbu_reduction",
+      "value": 0.3,
+      "unit": "fraction of DBUs waived",
+      "region": "AWS, Azure, GCP",
+      "tier_or_edition": "Premium/Enterprise",
+      "source": "https://www.databricks.com/product/pricing/databricks-lakehouse",
+      "checked": "2026-12-12",
+      "note": "'you use 30% fewer DBUs, while SKU prices stay the same ... When the promotion ends on January 31, 2027' - model as 0.7 x DBUs until 2027-01-31"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_2x_small",
+      "value": 4.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_x_small",
+      "value": 6.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_small",
+      "value": 12.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_medium",
+      "value": 24.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_large",
+      "value": 40.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_x_large",
+      "value": 80.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_2x_large",
+      "value": 144.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_3x_large",
+      "value": 272.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_4x_large",
+      "value": 528.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json and for SQL Classic/Pro/Serverless); Microsoft Azure page shows the same counts for SQL Pro and Serverless SQL"
+    },
+    {
+      "key": "sql_warehouse_dbu_per_hour_5x_large",
+      "value": 1042.0,
+      "unit": "DBU per hour per cluster",
+      "region": "AWS/GCP (calculator data; same for Classic, Pro, Serverless)",
+      "tier_or_edition": "all",
+      "source": "https://www.databricks.com/product/pricing/product-pricing/instance-types",
+      "checked": "2026-12-12",
+      "note": "from calculator data https://www.databricks.com/en-pricing-assets/data/pricing/AWS.json (identical in GCP.json) for SQL Pro and Serverless only; not listed for SQL Classic, and the Microsoft Azure page tables stop at 4X-Large"
+    }
+  ],
+  "snowflake": [
+    {
+      "key": "standard_credit_price_aws_us_east_1",
+      "value": 2.0,
+      "unit": "USD per credit (Platform Credit), on demand",
+      "region": "AWS US East (Northern Virginia) / us-east-1",
+      "tier_or_edition": "Standard",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Service Consumption Table effective 2026-12-10, Table 2(a) On Demand Platform Credit Pricing"
+    },
+    {
+      "key": "enterprise_credit_price_aws_us_east_1",
+      "value": 3.0,
+      "unit": "USD per credit (Platform Credit), on demand",
+      "region": "AWS US East (Northern Virginia) / us-east-1",
+      "tier_or_edition": "Enterprise",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Service Consumption Table effective 2026-12-10, Table 2(a) On Demand Platform Credit Pricing"
+    },
+    {
+      "key": "business_critical_credit_price_aws_us_east_1",
+      "value": 4.0,
+      "unit": "USD per credit (Platform Credit), on demand",
+      "region": "AWS US East (Northern Virginia) / us-east-1",
+      "tier_or_edition": "Business Critical",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Service Consumption Table effective 2026-12-10, Table 2(a) On Demand Platform Credit Pricing"
+    },
+    {
+      "key": "vps_credit_price_aws_us_east_1",
+      "value": 6.0,
+      "unit": "USD per credit (Platform Credit), on demand",
+      "region": "AWS US East (Northern Virginia) / us-east-1",
+      "tier_or_edition": "VPS (Virtual Private Snowflake)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Service Consumption Table effective 2026-12-10, Table 2(a) On Demand Platform Credit Pricing; VPS only via Order Form and also carries a separate annual per-deployment fee (not published)"
+    },
+    {
+      "key": "storage_on_demand_aws_us_east_1",
+      "value": 23.0,
+      "unit": "USD per TB-month (average compressed TB)",
+      "region": "AWS US East (Northern Virginia) / us-east-1",
+      "tier_or_edition": "all editions, On Demand",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 3(a) Standard Storage Pricing; capacity tiers range $23.00 (Tier 1) to $13.80 (Tier 7) by ACV"
+    },
+    {
+      "key": "wh_xs_credits_per_hour_gen1",
+      "value": 1,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_s_credits_per_hour_gen1",
+      "value": 2,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_m_credits_per_hour_gen1",
+      "value": 4,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_l_credits_per_hour_gen1",
+      "value": 8,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_xl_credits_per_hour_gen1",
+      "value": 16,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_2xl_credits_per_hour_gen1",
+      "value": 32,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_3xl_credits_per_hour_gen1",
+      "value": 64,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_4xl_credits_per_hour_gen1",
+      "value": 128,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column)"
+    },
+    {
+      "key": "wh_5xl_credits_per_hour_gen1",
+      "value": 256,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column); 5XL/6XL GA on AWS and Azure only (preview in US Gov), not available as Gen2, PDF footnote: may not be GA in all Regions"
+    },
+    {
+      "key": "wh_6xl_credits_per_hour_gen1",
+      "value": 512,
+      "unit": "credits per hour per cluster",
+      "region": "all clouds/regions",
+      "tier_or_edition": "standard warehouse Gen1 (any edition)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(a) Standard Warehouse; same in docs warehouses-overview (Gen1 column); 5XL/6XL GA on AWS and Azure only (preview in US Gov), not available as Gen2, PDF footnote: may not be GA in all Regions"
+    },
+    {
+      "key": "gen2_multiplier_aws",
+      "value": 1.35,
+      "unit": "x Gen1 credits per hour",
+      "region": "AWS (all Gen2 regions)",
+      "tier_or_edition": "standard warehouse Gen2",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(b) Gen 2 Warehouse credits/hour vs Table 1(a) (exact at every size XS..4XL, e.g. XS 1.35 vs 1); Gen2 not offered for 5XL/6XL"
+    },
+    {
+      "key": "gen2_multiplier_azure",
+      "value": 1.25,
+      "unit": "x Gen1 credits per hour",
+      "region": "Azure (all Gen2 regions)",
+      "tier_or_edition": "standard warehouse Gen2",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(b) Gen 2 Warehouse credits/hour vs Table 1(a) (exact at every size XS..4XL, e.g. XS 1.25 vs 1); Gen2 not offered for 5XL/6XL"
+    },
+    {
+      "key": "gen2_multiplier_gcp",
+      "value": 1.35,
+      "unit": "x Gen1 credits per hour",
+      "region": "GCP (all Gen2 regions)",
+      "tier_or_edition": "standard warehouse Gen2",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(b) Gen 2 Warehouse credits/hour vs Table 1(a) (exact at every size XS..4XL, e.g. XS 1.35 vs 1); Gen2 not offered for 5XL/6XL"
+    },
+    {
+      "key": "snowpark_optimized_memory_1x_multiplier",
+      "value": 1.0,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_1X (min size XS)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 16 GB; XS=1.00 credits/h; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "snowpark_optimized_memory_1x_x86_multiplier",
+      "value": 1.1,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_1X_X86 (min size XS)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 16 GB x86; XS=1.10 credits/h; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "snowpark_optimized_memory_16x_multiplier",
+      "value": 1.5,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_16X (min size M)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 256 GB; DEFAULT Snowpark-optimized constraint; M=6 credits/h vs 4; sizes M..6XL; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "snowpark_optimized_memory_16x_x86_multiplier",
+      "value": 1.5625,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_16X_X86 (min size M)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 256 GB x86; M=6.25 credits/h vs 4; sizes M..4XL; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "snowpark_optimized_memory_64x_multiplier",
+      "value": 1.875,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_64X (min size L)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 1 TB, PREVIEW; L=15 credits/h vs 8; sizes L..4XL; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "snowpark_optimized_memory_64x_x86_multiplier",
+      "value": 2.0,
+      "unit": "x Gen1 standard credits per hour (same size)",
+      "region": "all clouds",
+      "tier_or_edition": "Snowpark-optimized MEMORY_64X_X86 (min size L)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Derived ratio from Table 1(c), constant across sizes; 1 TB x86, PREVIEW; L=16 credits/h vs 8; sizes L..4XL; min sizes per docs https://docs.snowflake.com/en/user-guide/warehouses-snowpark-optimized"
+    },
+    {
+      "key": "interactive_wh_xs_credits_per_hour",
+      "value": 0.6,
+      "unit": "credits per hour (XS; doubles per size to 4XL=76.8)",
+      "region": "all clouds",
+      "tier_or_edition": "Interactive Warehouse",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 1(d); NOTE 60-minute minimum on each start/resume (not 60 s)"
+    },
+    {
+      "key": "warehouse_min_billed_seconds_per_start",
+      "value": 60,
+      "unit": "seconds",
+      "region": "all",
+      "tier_or_edition": "standard, Gen2 and Snowpark-optimized warehouses",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Minimum one minute of credits on each start/resume (and on resize-up, for the added credits); then per-second billing rounded up to the whole second. Also in docs https://docs.snowflake.com/en/user-guide/cost-understanding-compute and https://docs.snowflake.com/en/user-guide/warehouses-overview"
+    },
+    {
+      "key": "warehouse_billing_increment_seconds",
+      "value": 1,
+      "unit": "seconds",
+      "region": "all",
+      "tier_or_edition": "virtual warehouses",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "After the first 60 s, billed per second, rounded up to nearest whole second"
+    },
+    {
+      "key": "interactive_wh_min_billed_seconds_per_start",
+      "value": 3600,
+      "unit": "seconds",
+      "region": "all",
+      "tier_or_edition": "Interactive Warehouse",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "60-minute minimum per start/resume"
+    },
+    {
+      "key": "spcs_compute_node_min_billed_seconds_per_start",
+      "value": 300,
+      "unit": "seconds",
+      "region": "all",
+      "tier_or_edition": "SPCS compute nodes (excluding Postgres)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "5-minute minimum per start/resume; Postgres compute has 1-minute minimum"
+    },
+    {
+      "key": "cloud_services_credits_per_hour",
+      "value": 4.4,
+      "unit": "credits per hour of Cloud Services use",
+      "region": "all",
+      "tier_or_edition": "all editions",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Billed only above the daily Cloud Services Adjustment"
+    },
+    {
+      "key": "cloud_services_free_pct_of_daily_wh_credits",
+      "value": 10,
+      "unit": "percent of daily warehouse credits",
+      "region": "all",
+      "tier_or_edition": "all editions",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Cloud services free if <= 10% of daily Virtual Warehouse credits (computed daily, UTC per docs https://docs.snowflake.com/en/user-guide/cost-understanding-compute); serverless and SPCS do not count toward the 10% base"
+    },
+    {
+      "key": "ai_credit_price_on_demand_global",
+      "value": 2.0,
+      "unit": "USD per AI Credit, on demand",
+      "region": "Global",
+      "tier_or_edition": "AI Credits (all editions)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 2(b); new separate AI Credit unit for Cortex/AI features; Platform Credit capacity discount does not apply to AI Credits"
+    },
+    {
+      "key": "ai_credit_price_on_demand_regional",
+      "value": 2.2,
+      "unit": "USD per AI Credit, on demand",
+      "region": "Regional",
+      "tier_or_edition": "AI Credits (all editions)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 2(b)"
+    },
+    {
+      "key": "serverless_tasks_compute_multiplier",
+      "value": 0.9,
+      "unit": "Platform Credits per Compute-Hour (plus cloud services x1)",
+      "region": "all",
+      "tier_or_edition": "Serverless Tasks",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 5; Compute-Hour = XS-warehouse-equivalent hour; Serverless Tasks Flex = 0.5"
+    },
+    {
+      "key": "query_acceleration_compute_multiplier",
+      "value": 1,
+      "unit": "Platform Credits per Compute-Hour",
+      "region": "all",
+      "tier_or_edition": "Query Acceleration Service",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 5; relevant because new Gen2 warehouses get QAS enabled by default (max scale factor 8) per https://docs.snowflake.com/en/user-guide/warehouses-gen2"
+    },
+    {
+      "key": "clustering_classic_compute_multiplier",
+      "value": 2,
+      "unit": "Platform Credits per Compute-Hour (plus cloud services x1)",
+      "region": "all",
+      "tier_or_edition": "Clustering Classic (automatic clustering)",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 5; new 'Optima Clustering' alternative billed 0.007 Platform Credits per uncompressed GB"
+    },
+    {
+      "key": "snowpipe_credits_per_gb",
+      "value": 0.0037,
+      "unit": "Platform Credits per GB ingested",
+      "region": "all",
+      "tier_or_edition": "Snowpipe",
+      "source": "https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf",
+      "checked": "2026-12-12",
+      "note": "Table 5; text files (CSV/JSON/XML) billed on uncompressed size, binary (Parquet/Avro/ORC) on observed size; Snowpipe Streaming (new architecture) also 0.0037 per uncompressed GB"
+    }
+  ],
+  "redshift": [
+    {
+      "key": "ra3_large_on_demand_hourly",
+      "value": 0.543,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.large; same data as the public offer file in source; '$0.543 per Redshift RA3 ra3.large Compute Node-hour (or partial hour)'; effective 2026-11-01"
+    },
+    {
+      "key": "ra3_xlplus_on_demand_hourly",
+      "value": 1.086,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.xlplus; same data as the public offer file in source; '$1.086 per Redshift RA3 ra3.xlplus Compute Node-hour (or partial hour)'; effective 2026-11-01"
+    },
+    {
+      "key": "ra3_4xlarge_on_demand_hourly",
+      "value": 3.26,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.4xlarge; same data as the public offer file in source; '$3.26 per Redshift RA3 ra3.4xlarge Compute Node-hour (or partial hour)'; effective 2026-11-01"
+    },
+    {
+      "key": "ra3_16xlarge_on_demand_hourly",
+      "value": 13.04,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.16xlarge; same data as the public offer file in source; '$13.04 per Redshift RA3 ra3.16xlarge Compute Node-hour (or partial hour)'; effective 2026-11-01"
+    },
+    {
+      "key": "ra3_xlplus_reserved_1yr_no_upfront_hourly",
+      "value": 0.7602,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.xlplus; same data as the public offer file in source; offer effective 2026-12-11"
+    },
+    {
+      "key": "ra3_xlplus_reserved_1yr_all_upfront_fee",
+      "value": 6279.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.xlplus; same data as the public offer file in source; recurring hourly 0.0"
+    },
+    {
+      "key": "ra3_xlplus_reserved_1yr_all_upfront_effective_hourly",
+      "value": 0.716781,
+      "unit": "USD per node-hour (effective)",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Derived: upfront 6279.0 / 8760 h (365-day years) + recurring 0.0"
+    },
+    {
+      "key": "ra3_xlplus_reserved_3yr_no_upfront_hourly",
+      "value": 0.4725,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.xlplus; same data as the public offer file in source; offer effective 2026-12-11"
+    },
+    {
+      "key": "ra3_xlplus_reserved_3yr_all_upfront_fee",
+      "value": 10703.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.xlplus; same data as the public offer file in source; recurring hourly 0.0"
+    },
+    {
+      "key": "ra3_xlplus_reserved_3yr_all_upfront_effective_hourly",
+      "value": 0.407268,
+      "unit": "USD per node-hour (effective)",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Derived: upfront 10703.0 / 26280 h (365-day years) + recurring 0.0"
+    },
+    {
+      "key": "ra3_xlplus_reserved_1yr_partial_upfront_fee",
+      "value": 3187.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr Partial Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Plus recurring 0.363813 USD per node-hour; effective hourly 0.727626"
+    },
+    {
+      "key": "ra3_xlplus_reserved_3yr_partial_upfront_fee",
+      "value": 5637.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr Partial Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Plus recurring 0.214498 USD per node-hour; effective hourly 0.428996"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_1yr_no_upfront_hourly",
+      "value": 2.282,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.4xlarge; same data as the public offer file in source; offer effective 2026-12-11"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_1yr_all_upfront_fee",
+      "value": 18848.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.4xlarge; same data as the public offer file in source; recurring hourly 0.0"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_1yr_all_upfront_effective_hourly",
+      "value": 2.151598,
+      "unit": "USD per node-hour (effective)",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Derived: upfront 18848.0 / 8760 h (365-day years) + recurring 0.0"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_3yr_no_upfront_hourly",
+      "value": 1.4181,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.4xlarge; same data as the public offer file in source; offer effective 2026-12-11"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_3yr_all_upfront_fee",
+      "value": 32127.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:ra3.4xlarge; same data as the public offer file in source; recurring hourly 0.0"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_3yr_all_upfront_effective_hourly",
+      "value": 1.222489,
+      "unit": "USD per node-hour (effective)",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Derived: upfront 32127.0 / 26280 h (365-day years) + recurring 0.0"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_1yr_partial_upfront_fee",
+      "value": 9566.5,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 1yr Partial Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Plus recurring 1.092066 USD per node-hour; effective hourly 2.184132"
+    },
+    {
+      "key": "ra3_4xlarge_reserved_3yr_partial_upfront_fee",
+      "value": 16920.0,
+      "unit": "USD upfront per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Reserved 3yr Partial Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Plus recurring 0.643836 USD per node-hour; effective hourly 1.287672"
+    },
+    {
+      "key": "rms_storage_gb_month",
+      "value": 0.024,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "Redshift Managed Storage (RA3, RG and Serverless)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype RMS:ra3.* / RMS:rg.* / USE1-RMS:Serverless; same data as the public offer file in source; identical 0.024 for every RA3/RG node type and Serverless"
+    },
+    {
+      "key": "serverless_rpu_hour",
+      "value": 0.375,
+      "unit": "USD per RPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless, On-Demand",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-Redshift:ServerlessUsage; same data as the public offer file in source; billed per second, 60-second minimum (pricing page)"
+    },
+    {
+      "key": "serverless_reservation_1yr_no_upfront_rpu_hour",
+      "value": 0.3,
+      "unit": "USD per reserved RPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless Reservation 1yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Serverless Reservations: commit to a number of RPUs; see notes"
+    },
+    {
+      "key": "serverless_reservation_1yr_all_upfront_fee_per_rpu",
+      "value": 2497.0,
+      "unit": "USD upfront per reserved RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless Reservation 1yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Effective 0.285046 USD per RPU-hour"
+    },
+    {
+      "key": "serverless_reservation_3yr_no_upfront_rpu_hour",
+      "value": 0.2063,
+      "unit": "USD per reserved RPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless Reservation 3yr No Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Serverless Reservations: commit to a number of RPUs; see notes"
+    },
+    {
+      "key": "serverless_reservation_3yr_all_upfront_fee_per_rpu",
+      "value": 4928.0,
+      "unit": "USD upfront per reserved RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless Reservation 3yr All Upfront",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "Effective 0.187519 USD per RPU-hour"
+    },
+    {
+      "key": "concurrency_scaling_ra3_large_per_node_second",
+      "value": 0.00015,
+      "unit": "USD per node-second",
+      "region": "us-east-1",
+      "tier_or_edition": "Concurrency Scaling (beyond free credits)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype CS:ra3.large; same data as the public offer file in source; per-second, charged only beyond accumulated free credits"
+    },
+    {
+      "key": "concurrency_scaling_ra3_xlplus_per_node_second",
+      "value": 0.0003,
+      "unit": "USD per node-second",
+      "region": "us-east-1",
+      "tier_or_edition": "Concurrency Scaling (beyond free credits)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype CS:ra3.xlplus; same data as the public offer file in source; per-second, charged only beyond accumulated free credits"
+    },
+    {
+      "key": "concurrency_scaling_ra3_4xlarge_per_node_second",
+      "value": 0.0009,
+      "unit": "USD per node-second",
+      "region": "us-east-1",
+      "tier_or_edition": "Concurrency Scaling (beyond free credits)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype CS:ra3.4xlarge; same data as the public offer file in source; per-second, charged only beyond accumulated free credits"
+    },
+    {
+      "key": "concurrency_scaling_ra3_16xlarge_per_node_second",
+      "value": 0.00362,
+      "unit": "USD per node-second",
+      "region": "us-east-1",
+      "tier_or_edition": "Concurrency Scaling (beyond free credits)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype CS:ra3.16xlarge; same data as the public offer file in source; per-second, charged only beyond accumulated free credits"
+    },
+    {
+      "key": "rg_large_on_demand_hourly",
+      "value": 0.3801,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand (RG, Graviton; new 2026)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:rg.large; same data as the public offer file in source; not requested but AWS now recommends RG over RA3 (30% lower price per vCPU)"
+    },
+    {
+      "key": "rg_xlarge_on_demand_hourly",
+      "value": 0.7602,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand (RG, Graviton; new 2026)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:rg.xlarge; same data as the public offer file in source; not requested but AWS now recommends RG over RA3 (30% lower price per vCPU)"
+    },
+    {
+      "key": "rg_4xlarge_on_demand_hourly",
+      "value": 3.04267,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand (RG, Graviton; new 2026)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:rg.4xlarge; same data as the public offer file in source; not requested but AWS now recommends RG over RA3 (30% lower price per vCPU)"
+    },
+    {
+      "key": "rg_12xlarge_on_demand_hourly",
+      "value": 9.128,
+      "unit": "USD per node-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned, On-Demand (RG, Graviton; new 2026)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Node:rg.12xlarge; same data as the public offer file in source; not requested but AWS now recommends RG over RA3 (30% lower price per vCPU)"
+    },
+    {
+      "key": "spectrum_scan_per_tb",
+      "value": 5.0,
+      "unit": "USD per TB scanned",
+      "region": "us-east-1",
+      "tier_or_edition": "Redshift Spectrum (RA3/provisioned)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS says RG clusters' integrated data lake engine removes this per-TB fee"
+    },
+    {
+      "key": "serverless_base_rpu_min",
+      "value": 4,
+      "unit": "RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'You can adjust the Base capacity setting from 4 RPUs to 512 RPUs' (1024 in us-east-1 and 4 other regions); 4 RPU limited to 32 TB RMS, 8-24 RPU to 128 TB; >128 TB needs >=32 RPU. Pricing page: 'from 4 to 1024 RPUs'"
+    },
+    {
+      "key": "serverless_base_rpu_default",
+      "value": 128,
+      "unit": "RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'The default base capacity for Amazon Redshift Serverless is 128 RPUs.' Steps: 4->8 by 4, 8-512 by 8, 512-1024 by 32"
+    },
+    {
+      "key": "serverless_min_billing_seconds",
+      "value": 60,
+      "unit": "seconds",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless",
+      "source": "https://aws.amazon.com/redshift/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: billed 'on a per-second basis (with a 60-second minimum charge)'"
+    },
+    {
+      "key": "concurrency_scaling_free_hours_per_day",
+      "value": 1,
+      "unit": "hours per day per cluster",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned",
+      "source": "https://aws.amazon.com/redshift/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'Each cluster earns up to one hour of free Concurrency Scaling credits per day.'"
+    },
+    {
+      "key": "concurrency_scaling_free_hours_max_accrued",
+      "value": 30,
+      "unit": "hours per cluster",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned",
+      "source": "https://aws.amazon.com/redshift/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'You can accumulate up to 30 hours of free Concurrency Scaling credits for each active cluster.'"
+    },
+    {
+      "key": "ra3_large_vcpu",
+      "value": 2,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku YQV5REMUWQM38HB9 in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_large_memory_gib",
+      "value": 16,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku YQV5REMUWQM38HB9 in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_xlplus_vcpu",
+      "value": 4,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku YVF6CSKM7D9MR6YP in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_xlplus_memory_gib",
+      "value": 32,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku YVF6CSKM7D9MR6YP in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_4xlarge_vcpu",
+      "value": 12,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku ZYZ6HF4BA4HB6RED in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_4xlarge_memory_gib",
+      "value": 96,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku ZYZ6HF4BA4HB6RED in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_16xlarge_vcpu",
+      "value": 48,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku V3SQDWYU5P43BXJU in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "ra3_16xlarge_memory_gib",
+      "value": 384,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku V3SQDWYU5P43BXJU in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_large_vcpu",
+      "value": 2,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku UFPYXM5DQHHDVXWV in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_large_memory_gib",
+      "value": 16,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku UFPYXM5DQHHDVXWV in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_xlarge_vcpu",
+      "value": 4,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku 3T8KWJTJRZS9PABM in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_xlarge_memory_gib",
+      "value": 32,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku 3T8KWJTJRZS9PABM in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_4xlarge_vcpu",
+      "value": 16,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku NEPSKZHY8G32ZBKW in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_4xlarge_memory_gib",
+      "value": 128,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku NEPSKZHY8G32ZBKW in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_12xlarge_vcpu",
+      "value": 48,
+      "unit": "vCPU per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku W3KHNYKDB9WHSQD2 in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "rg_12xlarge_memory_gib",
+      "value": 384,
+      "unit": "GiB RAM per node",
+      "region": "us-east-1",
+      "tier_or_edition": "Provisioned node spec",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/working-with-clusters.html",
+      "checked": "2026-12-12",
+      "note": "Docs node-type table (vCPU, RAM (GiB)); identical to Price List API attributes vcpu/memory for sku W3KHNYKDB9WHSQD2 in https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRedshift/current/us-east-1/index.json"
+    },
+    {
+      "key": "serverless_memory_gb_per_rpu",
+      "value": 16,
+      "unit": "GB memory per RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'One RPU provides 16 GB of memory.' AWS writes GB here but GiB in the node tables, and publishes no vCPU per RPU. The 4-RPU entry config is described as '64 GB of memory'"
+    },
+    {
+      "key": "serverless_base_rpu_step_below_8",
+      "value": 4,
+      "unit": "RPU step",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless base capacity 4-8",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'You can set this value to 4 RPUs, or in units of 8 at or above 8 RPUs'; scaling: '4 to 8 RPUs: Increases in steps of 4 RPUs.' Allowed values below 8: only 4"
+    },
+    {
+      "key": "serverless_base_rpu_step",
+      "value": 8,
+      "unit": "RPU step",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless base capacity 8-512",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'in units of 8 at or above 8 RPUs (8,16,24...512)'"
+    },
+    {
+      "key": "serverless_base_rpu_step_above_512",
+      "value": 32,
+      "unit": "RPU step",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless base capacity 512-1024",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'You can increment or decrement RPUs in units of 32 when setting a base capacity between 512-1024.' Only in regions with the 1024 maximum"
+    },
+    {
+      "key": "serverless_base_rpu_max",
+      "value": 1024,
+      "unit": "RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless base capacity",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 1024 in US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Europe (Frankfurt); 'In other regions, the maximum base capacity is 512 RPUs.'"
+    },
+    {
+      "key": "serverless_base_rpu_max_other_regions",
+      "value": 512,
+      "unit": "RPU",
+      "region": "regions other than the five listed for 1024",
+      "tier_or_edition": "Serverless base capacity",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: 'In other regions, the maximum base capacity is 512 RPUs.'"
+    },
+    {
+      "key": "serverless_express_base_rpu_fixed",
+      "value": 64,
+      "unit": "RPU",
+      "region": "us-east-1",
+      "tier_or_edition": "Serverless express configuration",
+      "source": "https://docs.aws.amazon.com/redshift/latest/mgmt/serverless-capacity.html",
+      "checked": "2026-12-12",
+      "note": "Docs: express configuration 'runs on a fixed base of 64 Redshift Processing Units (RPUs) that the service sets and manages, with an optional maximum capacity of 64 to 1024 RPUs'"
+    }
+  ],
+  "glue_emr": [
+    {
+      "key": "glue_spark_etl_dpu_hour_glue6",
+      "value": 0.308,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Spark ETL standard, Glue 6.0+ (x86)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-DPU-Hour-Gen2; same data as the public offer file in source; '$0.308 per Data Processing Unit-Hour for AWS Glue ETL Job Run Glue 6.0+'"
+    },
+    {
+      "key": "glue_spark_etl_dpu_hour_glue6_graviton",
+      "value": 0.277,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Spark ETL standard, Glue 6.0+ Graviton (.GRAVITON workers)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-DPU-Hour-Graviton-Gen2; same data as the public offer file in source; '$0.277 per Data Processing Unit-Hour for AWS Glue ETL Job Run Graviton Glue 6.0+'"
+    },
+    {
+      "key": "glue_spark_etl_dpu_hour_legacy",
+      "value": 0.44,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Spark ETL standard, Glue 5.x and earlier",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-DPU-Hour; same data as the public offer file in source; '$0.44 per Data Processing Unit-Hour for AWS Glue ETL job'; Pricing page still states 'The price of 1 DPU-hour is $0.44' for pre-6.0 versions"
+    },
+    {
+      "key": "glue_flex_dpu_hour_glue6",
+      "value": 0.203,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Spark ETL Flex, Glue 6.0+",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-Flex-DPU-Hour-Gen2; same data as the public offer file in source; '$0.203 per Data Processing Unit-Hour for AWS Glue ETL Flex Job Run Glue 6.0+'"
+    },
+    {
+      "key": "glue_flex_dpu_hour_legacy",
+      "value": 0.29,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Spark ETL Flex, Glue versions before 6.0",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-Flex-DPU-Hour; same data as the public offer file in source; '$0.29 per Data Processing Unit-Hour for AWS Glue Flex ETL job'"
+    },
+    {
+      "key": "glue_memory_optimized_m_dpu_hour_glue6",
+      "value": 0.364,
+      "unit": "USD per M-DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "R workers (memory-optimized), Glue 6.0+ x86",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-M-DPU-Hour-Gen2; same data as the public offer file in source; '$0.364 per Memory optimized Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Glue 6.0+'"
+    },
+    {
+      "key": "glue_memory_optimized_m_dpu_hour_glue6_graviton",
+      "value": 0.328,
+      "unit": "USD per M-DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "R workers, Glue 6.0+ Graviton",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-M-DPU-Hour-Graviton-Gen2; same data as the public offer file in source; '$0.328 per Memory optimized Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run Graviton Glue 6.0+'"
+    },
+    {
+      "key": "glue_memory_optimized_m_dpu_hour_legacy",
+      "value": 0.52,
+      "unit": "USD per M-DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "R workers, Glue 4.0-5.x",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-ETL-M-DPU-Hour; same data as the public offer file in source; '$0.52 per Memory optimized Data Processing Unit-Hour for AWS Glue ETL Memory-Optimized Job Run'"
+    },
+    {
+      "key": "glue_interactive_session_dpu_hour_glue6",
+      "value": 0.308,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Interactive sessions, Glue 6.0+",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-GlueInteractiveSession-DPU-Hour-Gen2; same data as the public offer file in source; '$0.308 per Data Processing Unit-Hour for AWS Glue ETL Interactive Session Glue 6.0+'; min 2 DPU, default 5 DPU, 1-minute minimum (pricing page)"
+    },
+    {
+      "key": "glue_interactive_session_dpu_hour_legacy",
+      "value": 0.44,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Interactive sessions, pre-6.0",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-GlueInteractiveSession-DPU-Hour; same data as the public offer file in source; '$0.44 per Data Processing Unit-Hour for AWS Glue interactive sessions and job notebooks'"
+    },
+    {
+      "key": "glue_crawler_dpu_hour",
+      "value": 0.44,
+      "unit": "USD per DPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "Crawler",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSGlue/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-Crawler-DPU-Hour; same data as the public offer file in source; '$0.44 per Data Processing Unit-Hour for AWS Glue crawler'"
+    },
+    {
+      "key": "glue_min_billing_seconds",
+      "value": 60,
+      "unit": "seconds per job run",
+      "region": "us-east-1",
+      "tier_or_edition": "Glue 2.0 and later (Spark, Flex, Python shell, interactive sessions)",
+      "source": "https://aws.amazon.com/glue/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'Jobs that use AWS Glue versions 2.0 and later have a 1-minute minimum.' Billed per second after that"
+    },
+    {
+      "key": "glue_worker_g_025x_dpu",
+      "value": 0.25,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.025X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/add-job.html",
+      "checked": "2026-12-12",
+      "note": "2 vCPU, 4 GB; streaming jobs only, Glue 3.0+; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_1x_dpu",
+      "value": 1,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.1X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "4 vCPU, 16 GB; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_2x_dpu",
+      "value": 2,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.2X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "8 vCPU, 32 GB; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_4x_dpu",
+      "value": 4,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.4X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "16 vCPU, 64 GB; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_8x_dpu",
+      "value": 8,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.8X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "32 vCPU, 128 GB; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_12x_dpu",
+      "value": 12,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.12X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "48 vCPU, 192 GB; Glue 4.0+; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_g_16x_dpu",
+      "value": 16,
+      "unit": "DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "G.16X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "64 vCPU, 256 GB; Glue 4.0+; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_r_1x_dpu",
+      "value": 1,
+      "unit": "M-DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "R.1X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "M-DPU: 4 vCPU, 32 GB; billed at M-DPU rate; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_r_2x_dpu",
+      "value": 2,
+      "unit": "M-DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "R.2X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "M-DPU; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_r_4x_dpu",
+      "value": 4,
+      "unit": "M-DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "R.4X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "M-DPU; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "glue_worker_r_8x_dpu",
+      "value": 8,
+      "unit": "M-DPU per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "R.8X",
+      "source": "https://docs.aws.amazon.com/glue/latest/dg/worker-types.html",
+      "checked": "2026-12-12",
+      "note": "M-DPU; .GRAVITON variants (Glue 6.0+) have the same DPU count"
+    },
+    {
+      "key": "emr_serverless_x86_vcpu_hour",
+      "value": 0.052624,
+      "unit": "USD per vCPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Standard, x86",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-vCPUHours; same data as the public offer file in source; '$0.052624 per vCPU per hour in US East (N. Virginia)'"
+    },
+    {
+      "key": "emr_serverless_x86_gb_hour",
+      "value": 0.0057785,
+      "unit": "USD per GB-hour (memory)",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Standard, x86",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-MemoryGBHours; same data as the public offer file in source; '$0.0057785 per GB per hour in US East (N. Virginia)'"
+    },
+    {
+      "key": "emr_serverless_arm_vcpu_hour",
+      "value": 0.042094,
+      "unit": "USD per vCPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Standard, ARM (Graviton)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-ARM-vCPUHours; same data as the public offer file in source; '$0.042094 per ARM vCPU per hour in US East (N. Virginia)'"
+    },
+    {
+      "key": "emr_serverless_arm_gb_hour",
+      "value": 0.004628,
+      "unit": "USD per GB-hour (memory)",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Standard, ARM (Graviton)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-ARM-MemoryGBHours; same data as the public offer file in source; '$0.004628 per ARM GB per hour in US East (N. Virginia)'"
+    },
+    {
+      "key": "emr_serverless_flex_x86_vcpu_hour",
+      "value": 0.0210496,
+      "unit": "USD per vCPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Flex, x86 (executors only)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-FLEX-vCPUHours; same data as the public offer file in source; '$0.0210496 per Flex vCPU per hour in US East (N. Virginia)'; Flex Spark driver is billed at Standard rates (pricing page)"
+    },
+    {
+      "key": "emr_serverless_flex_x86_gb_hour",
+      "value": 0.0023114,
+      "unit": "USD per GB-hour (memory)",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Flex, x86 (executors only)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-FLEX-MemoryGBHours; same data as the public offer file in source; '$0.0023114 per Flex GB per hour in US East (N. Virginia)'; Flex Spark driver is billed at Standard rates (pricing page)"
+    },
+    {
+      "key": "emr_serverless_flex_arm_vcpu_hour",
+      "value": 0.0168376,
+      "unit": "USD per vCPU-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Flex, ARM (executors only)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-FLEX-ARM-vCPUHours; same data as the public offer file in source; '$0.0168376 per Flex ARM vCPU per hour in US East (N. Virginia)'; Flex Spark driver is billed at Standard rates (pricing page)"
+    },
+    {
+      "key": "emr_serverless_flex_arm_gb_hour",
+      "value": 0.0018512,
+      "unit": "USD per GB-hour (memory)",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless Flex, ARM (executors only)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-FLEX-ARM-MemoryGBHours; same data as the public offer file in source; '$0.0018512 per Flex ARM GB per hour in US East (N. Virginia)'; Flex Spark driver is billed at Standard rates (pricing page)"
+    },
+    {
+      "key": "emr_serverless_ephemeral_storage_gb_hour",
+      "value": 0.000111,
+      "unit": "USD per GB-hour (storage)",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless ephemeral storage (standard disks), beyond the free 20 GB per worker",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/ElasticMapReduce/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype USE1-EMR-SERVERLESS-StorageGBHours; same data as the public offer file in source; '$0.000111 per storage GB per hour in US East (N. Virginia)'"
+    },
+    {
+      "key": "emr_serverless_free_ephemeral_storage_gb_per_worker",
+      "value": 20,
+      "unit": "GB per worker",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless standard disks",
+      "source": "https://aws.amazon.com/emr/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'The first 20 GB of ephemeral storage is available for all workers by default'. Shuffle-optimized disks: 'You pay for the entire storage configured per worker, including the first 20 GB' (rate not found, see notes)"
+    },
+    {
+      "key": "emr_serverless_min_billing_seconds",
+      "value": 60,
+      "unit": "seconds",
+      "region": "us-east-1",
+      "tier_or_edition": "EMR Serverless",
+      "source": "https://aws.amazon.com/emr/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'rounded up to the nearest second with a 1-minute minimum', per worker from ready to stop"
+    }
+  ],
+  "aws_general": [
+    {
+      "key": "ebs_gp2_gb_month",
+      "value": 0.1,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp2",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype EBS:VolumeUsage.gp2; same data as the public offer file in source"
+    },
+    {
+      "key": "ebs_gp3_gb_month",
+      "value": 0.08,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp3",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype EBS:VolumeUsage.gp3; same data as the public offer file in source"
+    },
+    {
+      "key": "ebs_gp3_baseline_iops",
+      "value": 3000,
+      "unit": "IOPS included per volume",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp3",
+      "source": "https://aws.amazon.com/ebs/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'All gp3 volumes include a free baseline performance of 3,000 provisioned IOPS'"
+    },
+    {
+      "key": "ebs_gp3_baseline_throughput_mbps",
+      "value": 125,
+      "unit": "MB/s included per volume",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp3",
+      "source": "https://aws.amazon.com/ebs/pricing/",
+      "checked": "2026-12-12",
+      "note": "Pricing page: 'and 125 provisioned MB/s throughput'"
+    },
+    {
+      "key": "ebs_gp3_extra_iops_month",
+      "value": 0.005,
+      "unit": "USD per provisioned IOPS-month above 3,000",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp3",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype EBS:VolumeP-IOPS.gp3; same data as the public offer file in source"
+    },
+    {
+      "key": "ebs_gp3_extra_throughput_mbps_month",
+      "value": 0.04,
+      "unit": "USD per provisioned MiB/s-month above 125",
+      "region": "us-east-1",
+      "tier_or_edition": "EBS gp3",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype EBS:VolumeP-Throughput.gp3; same data as the public offer file in source; API unit is GiBps-mo at 40.96 (= 40.96/1024 per MiBps-mo), description '$0.04 per provisioned MiBps-month of gp3 - US East (N. Virginia)'. The pricing page example uses $0.06 'in a region that charges' it - not us-east-1"
+    },
+    {
+      "key": "nat_gateway_hour",
+      "value": 0.045,
+      "unit": "USD per NAT gateway-hour",
+      "region": "us-east-1",
+      "tier_or_edition": "NAT Gateway (zonal, standard)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype NatGateway-Hours; same data as the public offer file in source"
+    },
+    {
+      "key": "nat_gateway_gb_processed",
+      "value": 0.045,
+      "unit": "USD per GB processed",
+      "region": "us-east-1",
+      "tier_or_edition": "NAT Gateway (zonal, standard)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonEC2/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype NatGateway-Bytes; same data as the public offer file in source; internet egress is billed separately on top"
+    },
+    {
+      "key": "s3_standard_gb_month_first_50tb",
+      "value": 0.023,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Standard, first 50 TB/month",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-ByteHrs; same data as the public offer file in source; '$0.023 per GB - first 50 TB / month of storage used'"
+    },
+    {
+      "key": "s3_standard_ia_gb_month",
+      "value": 0.0125,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Standard-IA",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-SIA-ByteHrs; same data as the public offer file in source; '$0.0125 per GB-Month of storage used in Standard-Infrequent Access'"
+    },
+    {
+      "key": "s3_intelligent_tiering_frequent_gb_month_first_50tb",
+      "value": 0.023,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Intelligent-Tiering Frequent Access, first 50 TB",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-INT-FA-ByteHrs; same data as the public offer file in source; '$0.023 per GB - first 50 TB / month of storage used in Intelligent-Tiering, Frequent Access Tier'"
+    },
+    {
+      "key": "s3_intelligent_tiering_infrequent_gb_month",
+      "value": 0.0125,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Intelligent-Tiering Infrequent Access",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-INT-IA-ByteHrs; same data as the public offer file in source; '$0.0125 per GB-Month of storage used in Intelligent-Tiering, Infrequent Access Tier'"
+    },
+    {
+      "key": "s3_intelligent_tiering_archive_instant_gb_month",
+      "value": 0.004,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Intelligent-Tiering Archive Instant Access",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-INT-AIA-ByteHrs; same data as the public offer file in source; '$0.004 per GB-Month of storage used in Intelligent-Tiering, Archive Instant Access tier'"
+    },
+    {
+      "key": "s3_glacier_instant_retrieval_gb_month",
+      "value": 0.004,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Glacier Instant Retrieval",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-GIR-ByteHrs; same data as the public offer file in source; '$0.004 per GB-Month of storage used in Glacier Instant Retrieval'"
+    },
+    {
+      "key": "s3_glacier_flexible_retrieval_gb_month",
+      "value": 0.0036,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Glacier Flexible Retrieval (API name 'Amazon Glacier')",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-GlacierByteHrs; same data as the public offer file in source; '$0.0036 per GB / month of storage used - Amazon Glacier'"
+    },
+    {
+      "key": "s3_glacier_deep_archive_gb_month",
+      "value": 0.00099,
+      "unit": "USD per GB-month",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Glacier Deep Archive",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3GlacierDeepArchive/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype TimedStorage-GDA-ByteHrs; same data as the public offer file in source (separate service code AmazonS3GlacierDeepArchive)"
+    },
+    {
+      "key": "s3_standard_ia_retrieval_gb",
+      "value": 0.01,
+      "unit": "USD per GB retrieved",
+      "region": "us-east-1",
+      "tier_or_edition": "S3 Standard-IA",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonS3/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype Retrieval-SIA; same data as the public offer file in source; plus 30-day minimum duration and 128 KB minimum billable object (pricing page)"
+    },
+    {
+      "key": "data_transfer_out_internet_first_10tb_gb",
+      "value": 0.09,
+      "unit": "USD per GB",
+      "region": "us-east-1",
+      "tier_or_edition": "Data transfer out to internet, first 10 TB/month (after free tier)",
+      "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AWSDataTransfer/current/us-east-1/index.json",
+      "checked": "2026-12-12",
+      "note": "AWS Price List API GetProducts (us-east-1), usagetype DataTransfer-Out-Bytes; same data as the public offer file in source; '$0.090 per GB - first 10 TB / month data transfer out beyond the global free tier'; next 40 TB 0.085, next 100 TB 0.07, over 150 TB 0.05"
+    },
+    {
+      "key": "data_transfer_out_internet_free_gb_month",
+      "value": 100,
+      "unit": "GB per month",
+      "region": "us-east-1",
+      "tier_or_edition": "Free tier, aggregated across all services and regions (except China and GovCloud)",
+      "source": "https://aws.amazon.com/ec2/pricing/on-demand/",
+      "checked": "2026-12-12",
+      "note": "Page: 'AWS customers receive 100 GB of free data transfer out to the internet free each month'"
+    },
+    {
+      "key": "compute_savings_plans_max_discount_pct",
+      "value": 66,
+      "unit": "percent (up to)",
+      "region": "global",
+      "tier_or_edition": "Compute Savings Plans, 1 or 3 year",
+      "source": "https://aws.amazon.com/savingsplans/compute-pricing/",
+      "checked": "2026-12-12",
+      "note": "Page: 'help to reduce your costs by up to 66%'"
+    },
+    {
+      "key": "ec2_instance_savings_plans_max_discount_pct",
+      "value": 72,
+      "unit": "percent (up to)",
+      "region": "global",
+      "tier_or_edition": "EC2 Instance Savings Plans, 1 or 3 year",
+      "source": "https://aws.amazon.com/savingsplans/compute-pricing/",
+      "checked": "2026-12-12",
+      "note": "Page: 'offering savings up to 72%'"
+    }
+  ]
+}

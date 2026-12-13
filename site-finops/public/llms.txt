@@ -1,0 +1,14 @@
+# TiHub FinOps
+
+> Cloud and data platform cost optimization by TiHub, a senior-only data, cloud and AI engineering team. Free calculators for Databricks, Snowflake, Redshift, AWS Glue and AWS, a fixed-price Audit + Fix from €4,900 (1-2 weeks), or platform optimization paid from a share of realised savings (no savings, no fee). Remote, worldwide.
+
+- [Calculators](https://finops.tihub.space/#calc): today's cost on public list prices and savings levers, with read-only SQL to get real inputs
+- [Databricks cost calculator](https://finops.tihub.space/databricks-cost-calculator): DBU prices by product and tier on AWS, Azure, GCP
+- [Snowflake cost calculator](https://finops.tihub.space/snowflake-cost-calculator): credits by warehouse size and edition, Gen2, storage
+- [Redshift cost calculator](https://finops.tihub.space/redshift-cost-calculator): Serverless vs provisioned RA3 and RG, reserved, paused
+- [AWS Glue cost calculator](https://finops.tihub.space/aws-glue-cost-calculator): DPU-hours, Glue 6.0, Flex, EMR Serverless
+- [AWS cost savings calculator](https://finops.tihub.space/aws-cost-savings-calculator): gp2 to gp3, S3 Standard-IA, NAT Gateway, Savings Plans
+- [Pricing](https://finops.tihub.space/#offers): free cost snapshot, Audit + Fix, pay-from-savings optimization
+- [MCP server](https://mcp.tihub.space/): the same calculators inside ChatGPT, Claude, Cursor and Claude Code (https://mcp.tihub.space/mcp)
+- [TiHub](https://tihub.space): data engineering, AI implementation, staff augmentation, product development
+- [Book a call](https://koalendar.com/e/meet-with-tim-ziabirov)

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://finops.tihub.space/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://finops.tihub.space/databricks-cost-calculator</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://finops.tihub.space/snowflake-cost-calculator</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://finops.tihub.space/redshift-cost-calculator</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://finops.tihub.space/aws-glue-cost-calculator</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://finops.tihub.space/aws-cost-savings-calculator</loc><lastmod>2026-12-13</lastmod></url>
+</urlset>

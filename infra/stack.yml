@@ -1,0 +1,60 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: TiHub MCP server (mcp.tihub.space) - Lambda behind an HTTP API with a custom domain.
+Parameters:
+  CodeBucket: { Type: String }
+  CodeKey: { Type: String }
+  CertificateArn: { Type: String }
+  DomainName: { Type: String, Default: mcp.tihub.space }
+Resources:
+  Role:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement: [{ Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }]
+      ManagedPolicyArns: [arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole]
+      Tags: [{ Key: project, Value: tihub-mcp }]
+  Logs:
+    Type: AWS::Logs::LogGroup
+    Properties: { LogGroupName: /aws/lambda/tihub-mcp, RetentionInDays: 365 }
+  Fn:
+    Type: AWS::Lambda::Function
+    DependsOn: Logs
+    Properties:
+      FunctionName: tihub-mcp
+      Runtime: nodejs22.x
+      Architectures: [arm64]
+      Handler: server/lambda.handler
+      MemorySize: 512
+      Timeout: 25
+      Role: !GetAtt Role.Arn
+      Code: { S3Bucket: !Ref CodeBucket, S3Key: !Ref CodeKey }
+      Environment: { Variables: { NODE_OPTIONS: --enable-source-maps } }
+      Tags: [{ Key: project, Value: tihub-mcp }]
+  Api:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: tihub-mcp
+      ProtocolType: HTTP
+      Target: !GetAtt Fn.Arn
+      Tags: { project: tihub-mcp }
+  Invoke:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      FunctionName: !Ref Fn
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub arn:aws:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/*
+  Domain:
+    Type: AWS::ApiGatewayV2::DomainName
+    Properties:
+      DomainName: !Ref DomainName
+      DomainNameConfigurations: [{ CertificateArn: !Ref CertificateArn, EndpointType: REGIONAL, SecurityPolicy: TLS_1_2 }]
+      Tags: { project: tihub-mcp }
+  Mapping:
+    Type: AWS::ApiGatewayV2::ApiMapping
+    DependsOn: Domain
+    Properties: { ApiId: !Ref Api, DomainName: !Ref DomainName, Stage: $default }
+Outputs:
+  ApiEndpoint: { Value: !GetAtt Api.ApiEndpoint }
+  DomainTarget: { Value: !GetAtt Domain.RegionalDomainName }

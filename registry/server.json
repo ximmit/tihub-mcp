@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "space.tihub/tihub",
+  "title": "TiHub",
+  "description": "Cloud and data cost calculators: Databricks, Snowflake, Redshift, Glue, AWS. By TiHub engineers.",
+  "websiteUrl": "https://mcp.tihub.space/",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.tihub.space/mcp"
+    }
+  ]
+}

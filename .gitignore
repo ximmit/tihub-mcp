@@ -1,0 +1,7 @@
+node_modules/
+site-finops/dist/
+.DS_Store
+infra/.account
+.env
+*.pem
+keypair*
