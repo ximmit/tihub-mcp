@@ -44,8 +44,8 @@ PAPER = S.merge(S.LIGHT, {'acc': '#b45309', 'acc-soft': '#fdf1e2', 'acc-ink': '#
                           'cta-a': '#f6e3c8', 'cta-b': '#faefdf', 'cta-c': '#fdf8f1', 'feat-line': '#f0dcc0'})
 
 TITLE = 'TiHub FinOps · Cut your cloud and data bill, pay from the savings'
-DESC = ('Senior engineers with AI agents cut Databricks, Snowflake, Redshift, Glue, AWS, Azure and GCP costs. '
-        'Free calculators, a fixed-price audit from €4,900, or a share of what you save: no savings, no fee.')
+DESC = ('Senior engineers with AI agents cut Databricks, Snowflake, Redshift, AWS, Azure and GCP bills. '
+        'Free calculators, an audit from €4,900, or no savings, no fee.')
 
 CSS = '''
 .mcpbox { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; }
@@ -399,7 +399,7 @@ TOOL_PAGES = {
         slug='databricks-cost-calculator',
         title='Databricks Cost Calculator: DBU prices for 2026 · TiHub FinOps',
         h1='Databricks cost calculator',
-        desc=f'Estimate your monthly Databricks bill from DBUs on {CHECKED} list prices for AWS, Azure and GCP, and see what moving jobs off all-purpose clusters, auto-termination and spot instances save. Free, with read-only SQL for your real numbers.',
+        desc=f'Estimate your Databricks bill from DBUs on {CHECKED} list prices for AWS, Azure and GCP, and see what jobs clusters, auto-termination and spot save. Free.',
         lede='Put in your monthly DBUs by product, or run our read-only query on system.billing.usage and paste the totals. You get today\'s cost on list prices and the levers that cut it, each with its own number.',
         tables=dbx_tables,
         levers=['<b>Scheduled work on all-purpose clusters.</b> The same notebook run as a job costs ' + money(D_['aws']['premium']['jobs']) + ' instead of ' + money(D_['aws']['premium']['all_purpose']) + ' per DBU on AWS Premium.',
@@ -413,9 +413,9 @@ TOOL_PAGES = {
              ('Where do I get my real DBU numbers?', 'From the system table system.billing.usage joined to system.billing.list_prices. The calculator shows the read-only query; it runs in your workspace and nothing leaves it.')]),
     'snowflake': dict(
         slug='snowflake-cost-calculator',
-        title='Snowflake Cost Calculator: credits, warehouses and storage · TiHub FinOps',
+        title='Snowflake Cost Calculator: credits and warehouses · TiHub FinOps',
         h1='Snowflake cost calculator',
-        desc=f'Estimate your Snowflake bill from warehouse sizes and hours on {CHECKED} list prices (credit price by edition, Gen1 and Gen2 warehouses, storage), and see what auto-suspend and right-sizing save. Free, with read-only SQL.',
+        desc=f'Estimate your Snowflake bill from warehouse sizes and hours on {CHECKED} list prices, and see what auto-suspend and right-sizing save. Free, read-only SQL.',
         lede='List your warehouses with size and hours a day, or run our read-only query on WAREHOUSE_METERING_HISTORY. You get credits, dollars and the levers that cut them.',
         tables=snow_tables,
         levers=['<b>Idle time.</b> A warehouse bills every second it runs, with a 60-second minimum each time it resumes. Auto-suspend and fewer always-on warehouses cut credits that do no work.',
@@ -429,9 +429,9 @@ TOOL_PAGES = {
              ('Where do I get my real numbers?', 'From SNOWFLAKE.ACCOUNT_USAGE.WAREHOUSE_METERING_HISTORY for credits and QUERY_ATTRIBUTION_HISTORY for the idle share. The calculator shows both read-only queries.')]),
     'redshift': dict(
         slug='redshift-cost-calculator',
-        title='Redshift Cost Calculator: Serverless vs Provisioned (RA3, RG) · TiHub FinOps',
+        title='Redshift Cost Calculator: Serverless vs Provisioned · TiHub FinOps',
         h1='Redshift cost calculator: Serverless vs provisioned',
-        desc=f'Compare the monthly cost of the same Amazon Redshift workload on provisioned RA3 or RG nodes, reserved nodes, paused clusters and Serverless, on {CHECKED} list prices. Free, with the query to get your real usage.',
+        desc=f'Compare the monthly cost of one Redshift workload on RA3 or RG nodes, reserved nodes, paused clusters and Serverless, on {CHECKED} list prices. Free.',
         lede='Enter your node type, node count and busy hours. The calculator prices the same workload six ways and marks the cheapest. Our Serverless sizing assumption is stated in the result.',
         tables=rs_tables,
         levers=['<b>Pay for busy hours only.</b> A provisioned cluster bills every hour it is up. Pausing it outside busy hours, or moving to Serverless, removes the idle hours.',
@@ -446,7 +446,7 @@ TOOL_PAGES = {
         slug='aws-glue-cost-calculator',
         title='AWS Glue Cost Calculator: DPU-hours, Flex and Glue 6.0 · TiHub FinOps',
         h1='AWS Glue cost calculator',
-        desc=f'Estimate your AWS Glue Spark bill from DPU-hours or a list of jobs on {CHECKED} list prices, and see what Glue 6.0, Flex and EMR Serverless would save. Free, with the Cost Explorer command for your real numbers.',
+        desc=f'Estimate your AWS Glue Spark bill from DPU-hours or a list of jobs on {CHECKED} list prices, and see what Glue 6.0, Flex and EMR Serverless save. Free.',
         lede='Give your monthly DPU-hours, or list your jobs with worker type, workers, minutes and runs. The calculator applies the 1-minute minimum and prices the same capacity on Glue Flex and EMR Serverless.',
         tables=glue_tables,
         levers=[f'<b>Move to Glue 6.0 on Graviton.</b> {money(G_["glue_usd_per_dpu_hour"]["6.0+ Graviton"])} per DPU-hour instead of {money(G_["glue_usd_per_dpu_hour"]["5.x and earlier"])} for Glue 5.x and earlier. Each job needs a test run on the newer Spark.',
@@ -459,9 +459,9 @@ TOOL_PAGES = {
              ('Where do I get my real DPU-hours?', 'From Cost Explorer, grouped by usage type for the AWS Glue service. The calculator gives the read-only CLI command.')]),
     'aws': dict(
         slug='aws-cost-savings-calculator',
-        title='AWS Cost Savings Calculator: gp3, S3, NAT Gateway, Savings Plans · TiHub FinOps',
+        title='AWS Cost Savings Calculator: gp3, S3, NAT Gateway · TiHub FinOps',
         h1='AWS cost savings calculator',
-        desc=f'Estimate the monthly savings from the common AWS quick wins on {CHECKED} list prices: gp2 to gp3, S3 Standard-IA for rarely read data, VPC endpoints instead of NAT Gateway traffic, and Savings Plans. Free.',
+        desc=f'Estimate savings from common AWS quick wins on {CHECKED} list prices: gp2 to gp3, S3 Standard-IA, VPC endpoints instead of NAT, Savings Plans. Free.',
         lede='Enter what you have: GB of gp2 volumes, TB in S3, NAT gateways and their traffic, steady compute spend. Each quick win gets its own monthly number, and anything you do not know shows as a per-10% figure.',
         tables=aws_tables,
         levers=[f'<b>gp2 to gp3.</b> {money(A_["ebs_gp3_usd_per_gb_month"])} instead of {money(A_["ebs_gp2_usd_per_gb_month"])} per GB-month, with a 3,000 IOPS and 125 MB/s baseline included. Volumes convert online.',
