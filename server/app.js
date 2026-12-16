@@ -1,5 +1,5 @@
 // Web-standard request handler: POST /mcp is the MCP endpoint (stateless Streamable HTTP, JSON responses),
-// GET / is the human "connect" page. Used by the Lambda handler and by the local dev server.
+// GET / is the human "connect" page. Used by the production edge server and by the local dev server (server/dev.js).
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { registerTools, SERVER_INFO, INSTRUCTIONS } from './tools.js';
@@ -14,9 +14,13 @@ const CORS = {
   'access-control-expose-headers': 'mcp-session-id, mcp-protocol-version',
 };
 
+// Where event lines go: stdout by default (one JSON line each); the edge server (tihub-edge) plugs in its spool.
+let logSink = (obj) => console.log(JSON.stringify(obj));
+export function setLogSink(fn) { logSink = fn; }
+
 export function logEvent(evt, data) {
-  // One JSON line per event in CloudWatch. No IP addresses, no names, no emails.
-  console.log(JSON.stringify({ t: new Date().toISOString(), evt, ...data }));
+  // One JSON object per event. No IP addresses, no names, no emails.
+  logSink({ t: new Date().toISOString(), evt, ...data });
 }
 
 async function sendLead(a, meta) {

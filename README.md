@@ -52,8 +52,7 @@ MIT. Prices are public list prices from each vendor; your contract changes them.
 | `data/prices-YYYY-MM-DD.json` | Every list price with unit, region, official source URL and check date |
 | `docs/prices-notes-*.md` | How prices were collected and what was left out |
 | `scripts/gen_prices.py` | `data/*.json` → `engine/prices.js`. Re-run after a price refresh |
-| `server/` | `tools.js` (10 tools), `app.js` (Web-standard handler: `/mcp`, `/`, `/health`, `/robots.txt`, `/llms.txt`), `lambda.js`, `dev.js` |
-| `infra/` | `stack.yml` (Lambda arm64 + HTTP API + custom domain), `deploy.sh` |
+| `server/` | `tools.js` (10 tools), `app.js` (Web-standard handler: `/mcp`, `/`, `/health`, `/robots.txt`, `/llms.txt`; `setLogSink()` to route the event log), `dev.js` (plain Node HTTP server) |
 | `site-finops/` | `build.py` (reuses the security.tihub.space generator), `assets/calc.js`, `public/`, `deploy.sh`, `tests/site.check.cjs` |
 
 ### Commands
@@ -61,7 +60,6 @@ MIT. Prices are public list prices from each vendor; your contract changes them.
 ```bash
 npm test                          # engine arithmetic + end-to-end MCP over the SDK client
 npm run dev                       # http://127.0.0.1:8787/mcp
-bash infra/deploy.sh              # tests, zip, upload, CloudFormation stack tihub-mcp (needs TIHUB_AWS_ACCOUNT or infra/.account)
 node scripts/live-check.js        # official MCP client against https://mcp.tihub.space/mcp
 python3 site-finops/build.py      # → site-finops/dist
 bash site-finops/deploy.sh        # build + sync to s3://finops.tihub.space with content types
@@ -77,5 +75,5 @@ node site-finops/tests/site.check.cjs https://finops.tihub.space/   # browser ch
 
 ### DNS (Cloudflare zone tihub.space)
 
-- `mcp` CNAME → API Gateway regional domain (stack output `DomainTarget`), **DNS-only** (TLS by ACM in eu-west-1; the zone is Flexible SSL).
+- `mcp` → a Cloudflare Tunnel to a small VPS (since 16.12.2026; before that AWS Lambda behind API Gateway). Any Node 22 host works: put `handle()` from `server/app.js` behind an HTTP server, as `server/dev.js` does.
 - `finops` CNAME → `finops.tihub.space.s3-website-eu-west-1.amazonaws.com`, proxied.

@@ -1,10 +1,9 @@
-// End-to-end over the real MCP protocol: SDK client → web handler (same code the Lambda runs), no network.
+// End-to-end over the real MCP protocol: SDK client → web handler (same code the edge server runs), no network.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
-import { handle } from '../server/app.js';
-import { handler as lambdaHandler } from '../server/lambda.js';
+import { handle, setLogSink } from '../server/app.js';
 
 process.env.LEAD_DRY_RUN = '1';
 const BASE = 'https://mcp.tihub.space';
@@ -92,14 +91,18 @@ test('pages, CORS and methods', async () => {
   assert.equal((await handle(new Request(BASE + '/health'))).status, 200);
 });
 
-test('Lambda adapter: API Gateway v2 event in, MCP JSON out', async () => {
-  const body = JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'curl', version: '1' } } });
-  const r = await lambdaHandler({
-    rawPath: '/mcp', rawQueryString: '', headers: { host: 'mcp.tihub.space', 'content-type': 'application/json', accept: 'application/json, text/event-stream' },
-    requestContext: { http: { method: 'POST' } }, body, isBase64Encoded: false,
-  });
-  assert.equal(r.statusCode, 200);
-  const j = JSON.parse(r.body);
-  assert.equal(j.result.serverInfo.name, 'tihub');
-  assert.ok(j.result.instructions.length > 100);
+test('event log goes to the sink set with setLogSink, without IP addresses', async () => {
+  const got = [];
+  setLogSink((o) => got.push(o));
+  try {
+    const c = await client();
+    await c.callTool({ name: 'ai_business_ideas', arguments: { industry: 'restaurants' } });
+  } finally {
+    setLogSink((o) => console.log(JSON.stringify(o)));
+  }
+  const tool = got.find((o) => o.evt === 'tool');
+  assert.equal(tool.tool, 'ai_business_ideas');
+  assert.deepEqual(tool.args, { industry: 'restaurants' });
+  assert.ok(got.some((o) => o.evt === 'rpc'));
+  assert.ok(got.every((o) => !('ip' in o)));
 });

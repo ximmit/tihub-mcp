@@ -4,8 +4,7 @@
   "description": "TiHub MCP server (mcp.tihub.space) and the calculators engine shared with finops.tihub.space",
   "scripts": {
     "dev": "node server/dev.js",
-    "test": "node --test tests/",
-    "deploy": "bash infra/deploy.sh"
+    "test": "node --test tests/"
   },
   "type": "module",
   "dependencies": {
